@@ -11,6 +11,10 @@ public class PhotoService(DataContext db, IMapper mapper, IMediaStorageService c
     public async Task<PhotoDto?> GetAsync(int id)
     {
         var model = await _db.Photos.FindAsync(id);
+        if (model is null)
+        {
+            throw new Exception($"Unable to find element with id: {id}");
+        }
         var output = _mapper.Map<PhotoDto>(model);
         return output;
     }
