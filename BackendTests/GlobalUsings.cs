@@ -1,5 +1,4 @@
-﻿
-global using AutoMapper;
+﻿global using AutoMapper;
 global using Backend.Src.Application.Mappings;
 global using Backend.Src.Application.Models;
 global using Backend.Src.Application.Queries;
@@ -18,6 +17,11 @@ global using Backend.Src.Application.DTOs;
 global using Backend.Src.Application.Interfaces;
 global using Moq;
 global using Backend.Src.Infrastructure.Persistence;
-
-
-
+global using AutoFixture;
+global using AutoFixture.AutoNSubstitute;
+global using CloudinaryDotNet;
+global using CloudinaryDotNet.Actions;
+global using Microsoft.AspNetCore.Http;
+global using NSubstitute;
+global using NSubstitute.ExceptionExtensions;
+global using System.Net;
